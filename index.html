@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body>
+    <div>
+        <h1> Letter Count</h1>
+     <input type="text" id="inputText" placeholder="Type your text here" oninput="countLetters()">
+        <p id="result">Letter count: 0</p>
+    </div>
+    <br>
+    <br>
+
+
+   <div>
+    <button onclick="decrease()">-</button>
+    <div id="charCount">0</div>
+    <button onclick="increase()">+</button>
+</div>
+<br>
+<br>
+
+<div>
+    <input type="text" id="newInput" placeholder="New input">
+    <input type="text" id="newInput2" placeholder="New input 2">
+    <button onclick="swapText()">SwapText</button>
+</div>
+<br>
+<br>
+
+
+<h1> TO DO LIST</h1>
+<div>
+    <input type="text" id="todoInput" placeholder="Add a new task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="todoList"></ul>
+</div>
+</body>
+<script src="./script.js"></script>
+</html>
